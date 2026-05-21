@@ -1,0 +1,21 @@
+openapi: 3.0.1
+info:
+  title: Ifobs
+  version: 1.0.0
+paths:
+  /salary-project/binding:
+    post:
+      responses:
+        201:
+          description: 'CREATED'
+        400:
+          description: 'BAD REQUEST'
+          content:
+            application/json:
+              examples:
+                ErrorResponse:
+                  value: |-
+                    {
+                      "code":    "DUPLICATE_BINDING",
+                      "message": "Customer 4820019 already bound to project ZKP-00123 with different IBAN"
+                    }
