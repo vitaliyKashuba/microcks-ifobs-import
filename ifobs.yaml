@@ -12,4 +12,4 @@ paths:
             application/json:
               examples:
                 SuccessScenario:
-                  value: ""
+                  value: "{}"
