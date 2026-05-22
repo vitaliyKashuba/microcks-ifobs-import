@@ -8,3 +8,8 @@ paths:
       responses:
        201:
           description: 'CREATED'
+          content:
+            application/json:
+              examples:
+                SuccessScenario:
+                  value: ""
