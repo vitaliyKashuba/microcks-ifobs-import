@@ -11,5 +11,9 @@ paths:
           content:
             application/json:
               examples:
-                SuccessScenario:
-                  value: "{}"
+                Response:
+                  value: |-
+                    {
+                      "code":    "DUPLICATE_BINDING",
+                      "message": "Customer 4820019 already bound to project ZKP-00123 with different IBAN"
+                    }
