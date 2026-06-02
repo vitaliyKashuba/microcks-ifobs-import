@@ -6,7 +6,7 @@ paths:
   /salary-project/binding:
     post:
       responses:
-        400:
+        201:
           description: 'CREATED'
           content:
             application/json:
